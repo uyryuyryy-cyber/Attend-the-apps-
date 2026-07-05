@@ -1,0 +1,9 @@
+<resources>
+    <style name="Theme.StudyBlocker" parent="android:Theme.Material.Light.NoActionBar" />
+
+    <style name="Theme.StudyBlocker.Overlay" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowIsTranslucent">false</item>
+        <item name="android:windowBackground">@android:color/black</item>
+    </style>
+</resources>
